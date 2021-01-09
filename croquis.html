@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Alice Gioia</title>
+    <script src="https://use.fontawesome.com/05b0493684.js"></script>
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.3.1/css/all.css" integrity="sha384-9ralMzdK1QYsk4yBY680hmsb4/hJ98xK3w0TIaJ3ll4POWpWUYaA2bRjGGujGT8w"
+      crossorigin="anonymous">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js" integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8="
+      crossorigin="anonymous"></script>
+    <script type="text/javascript" src="js/main.js"></script>
+    <meta name="viewport" content="width=device-width">
+     <meta name="viewport" content="initial-scale=1, maximum-scale=1, user-scalable=no">
+
+
+<style>
+  </head>
+
+<style>
+
+.mySlides {display:none;}
+
+* {box-sizing: border-box;}
+
+  .header {text-align: left; padding-top: 30px; padding-bottom: 30px;}
+  .row {display: -ms-flexbox; /* IE10 */display: flex; -ms-flex-wrap: wrap; /* IE10 */flex-wrap: wrap; padding: 0 4px;}
+  /* Create four equal columns that sits next to each other */
+/* POUR LA GRILLE D'IMAGES*/
+  .column {-ms-flex: 50%; /* IE10 */ flex: 50%; max-width: 30%; padding: 0 4px;}
+/* POUR LES COLONES DE TEXTE*/
+  .column2 { -ms-flex: 50%; /* IE10 */ flex: 50%; max-width: 50%; padding: 0 20px; }
+  .column img { margin-top: 8px; vertical-align: middle; width: 100%;}
+  button{
+background-color: white;
+color: black;
+border: solid 10px black;
+padding: 10px;
+}
+button:hover{
+	background-color: black;
+	color: white;
+	border: solid 10px white;
+	padding: 10px;
+}
+  /* Responsive layout - makes a two column-layout instead of four columns */
+  @media screen and (max-width: 1000px) {
+  .column {
+      -ms-flex: 50%;
+      flex: 50%;
+      max-width: 50%; }
+  .column2 {
+    -ms-flex: 50%; /* IE10 */
+    flex: 50%;
+    max-width: 50%;
+    padding: 0 10px; } }
+  /* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
+  @media screen and (max-width: 600px) {
+  .column {
+      -ms-flex: 100%;
+      flex: 100%;
+      max-width: 100%; }
+  .column2 {
+    -ms-flex: 50%; /* IE10 */
+    flex: 50%;
+    max-width: 50%;
+  padding: 0 10px; } }
+
+</style>
+<!-- __________________-->
+
+
+
+
+  <body id="top" onselectstart="return false" oncontextmenu="return false" ondragstart="return false" onMouseOver="window.status='Il est strictement interdit de copier les images sur ce site'; return true;">
+  
+    <div class="wrapper">
+      <header>
+       <h1>
+          <a href="index.html">
+          <span class="s"><span class="ag">ag</span></span>
+            <span class="first"><span class="nom">Alice</span></span>
+            <span class="last"><span class="nom">Gioia</span></span>
+          </a>
+        </h1>
+        <nav>
+          <ul>
+            <li>
+              <a href="about.html">/à propos</a>
+            </li>
+            <li>
+              <a href="portfolio.html">/portfolio</a>
+            </li>
+            <li>
+              <a href="actu.html">/actu</a>
+            </li>
+            <li>
+              <a href="contact.html">/contact</a>
+            </li>
+        
+          </ul>
+        </nav>
+      </header>
+      <div class="content">
+        <div class="portfolio-item">
+
+            
+ <h2 class="title">
+Croquis, dessins, etc. <span class="symbole"><a style="text-decoration: none; color: #FF6666; font-weight: bold; font-size: 1.2em;" href="javascript:history.back()"> À </a></span>
+  </h2>
+
+  <h3>Des croquis et dessins réalisés ces dernières années</h3>
+
+<div class="w3-content" style="max-width:500px">
+
+
+
+    <img class="mySlides"src="img/croquis/dessin1.jpg" style="width:90%"/>
+  <img class="mySlides"src="img/croquis/dessin2.jpg" style="width:170%"/> 
+   <img class="mySlides"src="img/croquis/dessin3.jpg" style="width:90%"/>
+     <img class="mySlides"src="img/croquis/dessin4.jpg" style="width:90%"/>
+     
+
+    
+    
+
+      <img class="mySlides"src="img/croquis/dessin5.jpg" style="width:90%"/>
+       <img class="mySlides" src="img/croquis/dessin6.jpg" style="width:170%"/>
+         <img class="mySlides" src="img/croquis/dessin7.jpg" style="width:170%"/>
+
+
+   <img class="mySlides" src="img/croquis/dessin8.jpg" style="width:170%"/>
+  	  <img class="mySlides" src="img/croquis/dessin9.jpg" style="width:170%"/>
+  	    <img class="mySlides" src="img/croquis/dessin10.jpg" style="width:90%"/>
+
+</div>
+            <!-- ------------------------------ -->
+
+<p><br /></p>
+
+<p>Plusieurs techniques sont utilisées : aquarelle, encre de chine, stylos bic, stylos noirs, crayons de couleur, peinture acrylique et gouache, fusains, pastels gras et secs, pyrogravure, argile, tablette graphique etc.</p>
+<br>
+<p style="text-align:center;">————————————————————————————</p>
+<br><p>Still writing</p>
+</div>
+
+      </div>
+    </div>
+
+
+<script>
+var slideIndex = 0;
+carousel();
+
+function carousel() {
+  var i;
+  var x = document.getElementsByClassName("mySlides");
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none"; 
+  }
+  slideIndex++;
+  if (slideIndex > x.length) {slideIndex = 1} 
+  x[slideIndex-1].style.display = "block"; 
+  setTimeout(carousel, 3000); 
+}
+</script>
+
+  </body>
+</html>
+

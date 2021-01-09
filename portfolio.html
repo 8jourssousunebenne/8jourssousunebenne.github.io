@@ -1,0 +1,1558 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Alice Gioia</title>
+    <script src="https://use.fontawesome.com/05b0493684.js"></script>
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.3.1/css/all.css" integrity="sha384-9ralMzdK1QYsk4yBY680hmsb4/hJ98xK3w0TIaJ3ll4POWpWUYaA2bRjGGujGT8w"
+      crossorigin="anonymous">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js" integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8="
+      crossorigin="anonymous"></script>
+    <script type="text/javascript" src="js/main.js"></script>
+    <meta name="viewport" content="width=device-width">
+     <meta name="viewport" content="initial-scale=1, maximum-scale=1, user-scalable=no">
+      
+   <!-- le sketch processing en arriere-plan-->
+      <script src="js/p5/background/sketch.js"></script>
+      <script src="js/p5/background/p5.js"></script>
+      <script src="js/p5/background/p5.sound.js"></script>
+                  
+      
+  </head>
+  <body id="top" onselectstart="return false" oncontextmenu="return false" ondragstart="return false" onMouseOver="window.status='Il est strictement interdit de copier les images sur ce site'; return true;">
+
+    <div class="wrapper">
+        
+      <header>
+
+        <!--  LOGO  -->
+        <h1>
+          <a href="index.html">
+          <span class="s"><span class="ag">ag</span></span>
+            <span class="first"><span class="nom">Alice</span></span>
+            <span class="last"><span class="nom">Gioia</span></span>
+          </a>
+        </h1>
+
+         <!--  NAVIGATION  -->
+
+        <nav>
+          <ul>
+            <li>
+              <a href="about.html">/à propos</a>
+            </li>
+            <li>
+              <a href="portfolio.html">/portfolio</a>
+            </li>
+            <li>
+              <a href="actu.html">/actu</a>
+            </li>
+            <li>
+              <a href="contact.html">/contact</a>
+            </li>
+             <li>
+              <a href="portfolio-eng.html">|english</a>
+            </li>
+          </ul>
+        </nav>
+
+      </header>
+      <div class="content">
+        
+           <!--  CATÉGORIES  -->
+
+<section class="portfolio-index">
+  <p>Projets</p>
+  <div class="filter-row">
+    <h2>Voir: </h2>
+
+                       <!-- ———————  LISTE DES TAGS  ———————— -->
+
+    <ul class="tag-list blog-tags-list">
+      <li class="active" id="all-tag">
+        <a onclick="viewAll(); return false;">TOUT</a>
+      </li>
+      
+      <li class="blog-tag-item" id="graphisme-item">
+        <a onclick="filter('graphisme'); return false;"> Graphisme </a>
+ 	</li>
+          <li class="blog-tag-item" id="webdesign-item">
+        <a onclick="filter('webdesign'); return false;"> Webdesign </a>
+      </li>
+      
+      <li class="blog-tag-item" id="video-item">
+        <a onclick="filter('video'); return false;"> Vidéo </a>
+      </li>
+      
+      <li class="blog-tag-item" id="photographie-item">
+        <a onclick="filter('photo'); return false;"> Photographie </a>
+      </li>
+      
+      <li class="blog-tag-item" id="animation-item">
+        <a onclick="filter('animation'); return false;"> Animation </a>
+      </li>
+      
+      <li class="blog-tag-item" id="dessin-item">
+        <a onclick="filter('dessin'); return false;"> Dessin </a>
+      </li>
+      
+      <li class="blog-tag-item" id="article-item">
+        <a onclick="filter('article'); return false;"> Articles </a>
+      </li>
+
+      <li class="blog-tag-item" id="son-item">
+        <a onclick="filter('son'); return false;"> Son </a>
+      </li>
+      
+        <li class="blog-tag-item" id="code-item">
+        <a onclick="filter('code'); return false;"> Code </a>
+ 	</li>
+        
+         <li class="blog-tag-item" id="3d-item">
+        <a onclick="filter('3d'); return false;"> 3D | Blender</a>
+ 	</li>
+
+    </ul>
+  </div>
+<!-- ————————————————————————CONTAINER CATEGORIES ——————————————————————————— -->
+
+    <!-- ———— GRAPHISME ———— -->
+     <div class="blog-list-container hidden" id="graphisme-container">
+        <div class="portfolio-items">
+          
+            
+                  <!--  PUNCHLINE  -->
+        <a href="punchline.html" class="item">
+                    
+            <img src="img/punchline.gif" alt="Punchline" />
+          
+             <div class="filter"></div>
+             <h2 class="item-title">Punchline</h2>
+          
+              <div class="tags">
+              
+                <div class="tag">graphisme</div>  <div class="tag">animation</div>
+                <div class="tag">webdesign</div> <div class="tag">code</div> 
+              </div>
+          
+        </a>
+
+                  <!--  MOMEM  -->
+        <a href="momem.html" class="item">
+                    
+            <img src="img/momem_capture.gif" alt="Museum of Modern Electronic Music - Free Party" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Museum of Modern Electronic Music - Free Party</h2>
+          
+            <div class="tags">
+              
+               <div class="tag">graphisme</div>
+              
+              <div class="tag">son</div>
+
+               <div class="tag">video</div>
+
+               <div class="tag">animation</div>
+
+              
+            </div>
+          
+        </a>
+
+               <!--  LYON 2020  -->    
+        <a href="lyon_2020.html" class="item">
+                    
+            <img src="img/logo_lyon_2020.jpg" alt="Lyon 2020" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Lyon 2020</h2>
+            
+              <div class="tags">
+                
+              <div class="tag">graphisme</div>
+                
+                  <div class="tag">dessin</div>
+                  
+                    <div class="tag">animation</div> 
+                
+              </div>
+            
+          </a>
+
+                <!--  MARTINIERE OCCULTE  -->
+        <a href="martiniere-occulte.html" class="item">
+                      
+              <img src="img/symbole_occulte.gif" alt="La Martiniere Occulte.html" />
+            
+              <div class="filter"></div>
+             <h2 class="item-title">La Martinière occulte</h2>
+            
+              <div class="tags">
+                
+                <div class="tag">graphisme</div>
+                  <div class="tag">animation</div>
+                   <div class="tag">son</div>
+                  <div class="tag">video</div>
+                    <div class="tag">dessin</div>
+               </div>
+
+        </a>
+                  <!--  LINO  -->
+        <a href="lino.html" class="item">
+                    
+            <img src="img/lino.jpg" alt="Linogravure, dyptique" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Linogravure</h2>
+            
+            <div class="tags">
+              
+                <div class="tag">dessin</div>
+              
+                <div class="tag">graphisme</div>
+              
+            </div>
+          
+          </a>
+
+                 <!--  SERIGRAPHIE  -->
+        <a href="serigraphie.html" class="item">
+                    
+            <img src="img/serigraphie.jpg" alt="Serigraphie, la tête dans les étoiles" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Sérigraphie</h2>
+            
+            <div class="tags">
+              
+                <div class="tag">dessin</div>
+              
+                <div class="tag">graphisme</div>
+              
+            </div>
+          
+          </a>
+      
+                  <!-- RELATION PHOTO ——— -->
+         <a href="relation-photo.html" class="item">
+                    
+             <img src="img/portfolio/miniatures/miniature_rel_photo.jpg" alt="La Relation Photo" />
+            
+              <div class="filter"></div>
+              <h2 class="item-title">La Relation | Photo</h2>
+              
+              <div class="tags">
+                
+                  <div class="tag">graphisme</div>  <div class="tag">photo</div>
+                  <div class="tag">animation</div> 
+              </div>
+            
+          </a>
+                 <!-- RELATION DESSIN ——— -->
+        <a href="relation-dessin.html" class="item">
+                    
+               <img src="img/portfolio/miniatures/miniature_rel_dessin.jpg" alt="La Relation Dessin" />
+            
+             <div class="filter"></div>
+             <h2 class="item-title">La Relation | Dessin</h2>
+            
+              <div class="tags">
+                
+                  <div class="tag">graphisme</div>  <div class="tag">dessin</div>
+                  
+              </div>
+          
+          </a>
+                         <!-- ———PROCESSING ——— -->
+        <a href="processing.html" class="item">
+                    
+            <img src="img/processing2.gif" alt="Processing" />
+            
+            <div class="filter"></div>
+            <h2 class="item-title">Processing</h2>
+            
+            <div class="tags">
+              
+                <div class="tag">code</div>
+
+                 <div class="tag">graphisme</div>
+
+                  <div class="tag">animation</div>
+            </div>
+          
+          </a>
+
+                     <!-- ———EMIGRE ——— -->
+        <a href="emigre.html" class="item">
+                    
+            <img src="img/emigre2.gif" alt="Gif pour Emigre" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Gif pour Emigre</h2>
+            
+            <div class="tags">
+              
+                <div class="tag">graphisme</div>
+              
+                <div class="tag">animation</div>
+
+                <div class="tag">webdesign</div>
+              
+            </div>
+          
+          </a>
+                     <!-- ———AFFICHES TNBA ——— -->
+        <a href="affiches-tnba.html" class="item">
+                    
+            <img src="img/affiche-tnba.jpg" alt="Affiches pour le TNBA" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Affiches pour le TNBA</h2>
+            
+            <div class="tags">
+              
+                <div class="tag">graphisme</div>
+                <div class="tag">photo</div>
+
+              
+            </div>
+          
+          </a>
+                  <!-- ———AFFICHES PDJ ——— -->
+        <a href="affiches-pdj.html" class="item">
+                    
+               <img src="img/portfolio/miniatures/miniature_pdj.jpg" alt="Affiches Théâtre du Point du Jour" />
+            
+              <div class="filter"></div>
+              <h2 class="item-title">Affiches pour le théâtre du Point du Jour</h2>
+            
+              <div class="tags">
+                
+                  <div class="tag">graphisme</div>
+                  <div class="tag">dessin</div>
+                  <div class="tag">webdesign</div>
+
+              </div>
+          
+          </a>
+                         <!-- ———PERFORMANCE ——— -->
+        <a href="performance.html" class="item">
+                    
+            <img src="img/performance.gif" alt="Performance" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Il ne faut pas jouer avec la nourriture | Performance</h2>
+            
+            <div class="tags">
+              
+                <div class="tag">video</div>  <div class="tag">animation</div>
+                <div class="tag">graphisme</div> 
+            </div>
+          
+          </a>
+
+
+          
+        </div>
+      </div>
+
+   <!-- ———— WEBDESIGN ———— -->
+    
+     <div class="blog-list-container hidden" id="webdesign-container">
+        <div class="portfolio-items">
+      
+             <!--  PUNCHLINE  -->
+        <a href="punchline.html" class="item">
+                    
+            <img src="img/punchline.gif" alt="Punchline" />
+          
+             <div class="filter"></div>
+             <h2 class="item-title">Punchline</h2>
+          
+              <div class="tags">
+              
+                <div class="tag">graphisme</div>  <div class="tag">animation</div>
+                <div class="tag">webdesign</div> <div class="tag">code</div> 
+              </div>
+          
+        </a>
+
+                   <!-- ———EMIGRE ——— -->
+        <a href="emigre.html" class="item">
+                    
+            <img src="img/emigre2.gif" alt="Gif pour Emigre" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Gif pour Emigre</h2>
+            
+            <div class="tags">
+              
+                <div class="tag">graphisme</div>
+              
+                <div class="tag">animation</div>
+
+                <div class="tag">webdesign</div>
+              
+            </div>
+          
+        </a>
+
+                 <!-- ———AFFICHES PDJ ——— -->
+        <a href="affiches-pdj.html" class="item">
+                    
+              <img src="img/portfolio/miniatures/miniature_pdj.jpg" alt="Affiches Théâtre du Point du Jour" />
+            
+              <div class="filter"></div>
+              <h2 class="item-title">Affiches pour le théâtre du Point du Jour</h2>
+            
+              <div class="tags">
+                
+                  <div class="tag">graphisme</div>
+                  <div class="tag">dessin</div>
+                  <div class="tag">webdesign</div>
+
+              </div>
+          
+          </a>
+
+          </div>
+      </div>
+
+   <!-- ———— VIDEO ———— -->
+    
+     <div class="blog-list-container hidden" id="video-container">
+        <div class="portfolio-items">
+           
+            <!--  MOMEM  -->
+        <a href="momem.html" class="item">
+                    
+            <img src="img/momem_capture.gif" alt="Museum of Modern Electronic Music - Free Party" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Museum of Modern Electronic Music - Free Party</h2>
+          
+            <div class="tags">
+              
+               <div class="tag">graphisme</div>
+              
+              <div class="tag">son</div>
+
+               <div class="tag">video</div>
+
+               <div class="tag">animation</div>
+
+              
+            </div>
+          
+        </a>
+
+         <!--  MARTINIERE OCCULTE  -->
+        <a href="martiniere-occulte.html" class="item">
+                      
+              <img src="img/symbole_occulte.gif" alt="La Martiniere Occulte.html" />
+            
+              <div class="filter"></div>
+             <h2 class="item-title">La Martinière occulte</h2>
+            
+              <div class="tags">
+                
+                <div class="tag">graphisme</div>
+                  <div class="tag">animation</div>
+                   <div class="tag">son</div>
+                  <div class="tag">video</div>
+                    <div class="tag">dessin</div>
+               </div>
+
+        </a>
+
+         <!--  SINDBAD  -->
+        <a href="sindbad.html" class="item">
+                    
+            <img src="img/marseille.png" alt="Sindbad" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Sindbad à Marseille</h2>
+            
+            <div class="tags">
+              
+                <div class="tag">video</div>
+                <div class="tag">photo</div>
+              
+            </div>
+          
+          </a>
+
+           <!--  LYON-SAINTE  -->
+        <a href="lyon-sainte.html" class="item">
+                    
+            <img src="img/taxi.jpg" alt="Lyon - Saint-Étienne, un trajet en photos" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Saint-Étienne — Lyon</h2>
+          
+            <div class="tags">
+              
+                <div class="tag">photo</div>
+              <div class="tag">video</div>
+              
+            </div>
+          
+          </a>
+
+           <!-- STOPMO MIXTE ——— -->
+        <a href="stopmo-mix.html" class="item">
+                    
+            <img src="img/culture_dos.gif" alt="Stopmotion techniques mixtes" />
+          
+             <div class="filter"></div>
+             <h2 class="item-title">Stop Motion avec techniques mixtes</h2>
+            
+              <div class="tags">
+              
+                 <div class="tag">animation</div>
+                  <div class="tag">dessin</div>
+                    <div class="tag">video</div>
+              
+              
+                </div>
+          
+          </a>
+      
+            <!-- STOPMO DIGITAL ——— -->
+          <a href="stopmo-futbol.html" class="item">
+                    
+                <img src="img/futbol.gif" alt="Futbol" />
+                
+                <div class="filter"></div>
+                <h2 class="item-title">Stop Motion digital</h2>
+                
+                  <div class="tags">
+                    
+                 <div class="tag">animation</div>
+                  <div class="tag">dessin</div>
+                    <div class="tag">video</div>
+              
+                       </div>
+          
+          </a>
+
+                   <!-- ———PERFORMANCE ——— -->
+        <a href="performance.html" class="item">
+                    
+            <img src="img/performance.gif" alt="Performance" />
+          
+              <div class="filter"></div>
+              <h2 class="item-title">Il ne faut pas jouer avec la nourriture | Performance</h2>
+              
+                <div class="tags">
+              
+                <div class="tag">video</div>  <div class="tag">animation</div>
+                <div class="tag">graphisme</div> 
+            </div>
+          
+          </a>
+
+
+
+          </div>
+      </div>
+
+
+   <!-- ———— PHOTO ———— -->
+    
+     <div class="blog-list-container hidden" id="photo-container">
+        <div class="portfolio-items">
+      
+
+      <!--  SINDBAD  -->
+        <a href="sindbad.html" class="item">
+                    
+            <img src="img/marseille.png" alt="Sindbad" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Sindbad à Marseille</h2>
+            
+            <div class="tags">
+              
+                <div class="tag">video</div>
+                <div class="tag">photo</div>
+              
+            </div>
+          
+          </a>
+
+    <!--  LYON-SAINTE  -->
+        <a href="lyon-sainte.html" class="item">
+                    
+            <img src="img/taxi.jpg" alt="Lyon - Saint-Étienne, un trajet en photos" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Saint-Étienne — Lyon</h2>
+          
+            <div class="tags">
+              
+                <div class="tag">photo</div>
+              <div class="tag">video</div>
+              
+            </div>
+          
+           </a>
+
+
+   <!-- RELATION PHOTO ——— -->
+         <a href="relation-photo.html" class="item">
+                    
+              <img src="img/portfolio/miniatures/miniature_rel_photo.jpg" alt="La Relation Photo" />
+            
+              <div class="filter"></div>
+              <h2 class="item-title">La Relation | Photo</h2>
+              
+              <div class="tags">
+                
+                  <div class="tag">graphisme</div>  <div class="tag">photo</div>
+                  <div class="tag">animation</div> 
+              </div>
+            
+          </a>
+
+ <!-- ———AFFICHES TNBA ——— -->
+        <a href="affiches-tnba.html" class="item">
+                    
+            <img src="img/affiche-tnba.jpg" alt="Affiches pour le TNBA" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Affiches pour le TNBA</h2>
+            
+            <div class="tags">
+              
+                <div class="tag">graphisme</div>
+                <div class="tag">photo</div>
+
+              
+            </div>
+          
+          </a>
+
+</div> 
+</div>
+
+   <!-- ———— ANIMATION ———— -->
+    
+     <div class="blog-list-container hidden" id="animation-container">
+        <div class="portfolio-items">
+      
+          <!--  PUNCHLINE  -->
+        <a href="punchline.html" class="item">
+                    
+            <img src="img/punchline.gif" alt="Punchline" />
+          
+             <div class="filter"></div>
+             <h2 class="item-title">Punchline</h2>
+          
+              <div class="tags">
+              
+                <div class="tag">graphisme</div>  <div class="tag">animation</div>
+                <div class="tag">webdesign</div> <div class="tag">code</div> 
+              </div>
+          
+        </a>
+
+                  <!--  MOMEM  -->
+        <a href="momem.html" class="item">
+                    
+            <img src="img/momem_capture.gif" alt="Museum of Modern Electronic Music - Free Party" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Museum of Modern Electronic Music - Free Party</h2>
+          
+            <div class="tags">
+              
+               <div class="tag">graphisme</div>
+              
+              <div class="tag">son</div>
+
+               <div class="tag">video</div>
+
+               <div class="tag">animation</div>
+
+              
+            </div>
+          
+        </a>
+
+               <!--  LYON 2020  -->    
+        <a href="lyon_2020.html" class="item">
+                    
+            <img src="img/logo_lyon_2020.jpg" alt="Lyon 2020" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Lyon 2020</h2>
+            
+              <div class="tags">
+                
+              <div class="tag">graphisme</div>
+                
+                  <div class="tag">dessin</div>
+                  
+                    <div class="tag">animation</div> 
+                
+              </div>
+            
+          </a>
+
+                <!--  MARTINIERE OCCULTE  -->
+        <a href="martiniere-occulte.html" class="item">
+                      
+              <img src="img/symbole_occulte.gif" alt="La Martiniere Occulte.html" />
+            
+              <div class="filter"></div>
+             <h2 class="item-title">La Martinière occulte</h2>
+            
+              <div class="tags">
+                
+                <div class="tag">graphisme</div>
+                  <div class="tag">animation</div>
+                   <div class="tag">son</div>
+                  <div class="tag">video</div>
+                    <div class="tag">dessin</div>
+               </div>
+
+        </a>
+
+          <!-- RELATION PHOTO ——— -->
+         <a href="relation-photo.html" class="item">
+                    
+              <img src="img/portfolio/miniatures/miniature_rel_photo.jpg" alt="La Relation Photo" />
+            
+              <div class="filter"></div>
+              <h2 class="item-title">La Relation | Photo</h2>
+              
+              <div class="tags">
+                
+                  <div class="tag">graphisme</div>  <div class="tag">photo</div>
+                  <div class="tag">animation</div> 
+              </div>
+            
+          </a>
+     <!-- ———PROCESSING ——— -->
+        <a href="processing.html" class="item">
+                    
+            <img src="img/processing2.gif" alt="Processing" />
+            
+            <div class="filter"></div>
+            <h2 class="item-title">Processing</h2>
+            
+            <div class="tags">
+              
+                <div class="tag">code</div>
+
+                 <div class="tag">graphisme</div>
+
+                  <div class="tag">animation</div>
+            </div>
+          
+          </a>
+
+                     <!-- ———EMIGRE ——— -->
+        <a href="emigre.html" class="item">
+                    
+            <img src="img/emigre2.gif" alt="Gif pour Emigre" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Gif pour Emigre</h2>
+            
+            <div class="tags">
+              
+                <div class="tag">graphisme</div>
+              
+                <div class="tag">animation</div>
+
+                <div class="tag">webdesign</div>
+              
+            </div>
+          
+          </a>
+
+            <!-- STOPMO MIXTE ——— -->
+        <a href="stopmo-mix.html" class="item">
+                    
+            <img src="img/culture_dos.gif" alt="Stopmotion techniques mixtes" />
+          
+             <div class="filter"></div>
+             <h2 class="item-title">Stop Motion avec techniques mixtes</h2>
+            
+              <div class="tags">
+              
+                 <div class="tag">animation</div>
+                  <div class="tag">dessin</div>
+                    <div class="tag">video</div>
+              
+              
+                </div>
+          
+          </a>
+      
+            <!-- STOPMO DIGITAL ——— -->
+          <a href="stopmo-futbol.html" class="item">
+                    
+                <img src="img/futbol.gif" alt="Futbol" />
+                
+                <div class="filter"></div>
+                <h2 class="item-title">Stop Motion digital</h2>
+                
+                  <div class="tags">
+                    
+                 <div class="tag">animation</div>
+                  <div class="tag">dessin</div>
+                    <div class="tag">video</div>
+              
+                       </div>
+          
+          </a>
+      <!-- ———PERFORMANCE ——— -->
+        <a href="performance.html" class="item">
+                    
+            <img src="img/performance.gif" alt="Performance" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Il ne faut pas jouer avec la nourriture | Performance</h2>
+            
+            <div class="tags">
+              
+                <div class="tag">video</div>  <div class="tag">animation</div>
+                <div class="tag">graphisme</div> 
+            </div>
+          
+          </a>
+
+
+          </div>
+     </div>
+
+   <!-- ———— DESSIN ———— -->
+    
+     <div class="blog-list-container hidden" id="dessin-container">
+        <div class="portfolio-items">
+          
+            <!--  LYON 2020  -->    
+        <a href="lyon_2020.html" class="item">
+                    
+            <img src="img/logo_lyon_2020.jpg" alt="Lyon 2020" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Lyon 2020</h2>
+            
+              <div class="tags">
+                
+              <div class="tag">graphisme</div>
+                
+                  <div class="tag">dessin</div>
+                  
+                    <div class="tag">animation</div> 
+                
+              </div>
+            
+          </a>
+
+                <!--  MARTINIERE OCCULTE  -->
+        <a href="martiniere-occulte.html" class="item">
+                      
+              <img src="img/symbole_occulte.gif" alt="La Martiniere Occulte.html" />
+            
+              <div class="filter"></div>
+             <h2 class="item-title">La Martinière occulte</h2>
+            
+              <div class="tags">
+                
+                <div class="tag">graphisme</div>
+                  <div class="tag">animation</div>
+                   <div class="tag">son</div>
+                  <div class="tag">video</div>
+                    <div class="tag">dessin</div>
+               </div>
+
+        </a>
+
+             <!--  LINO  -->
+        <a href="lino.html" class="item">
+                    
+            <img src="img/lino.jpg" alt="Linogravure, dyptique" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Linogravure</h2>
+            
+            <div class="tags">
+              
+                <div class="tag">dessin</div>
+              
+                <div class="tag">graphisme</div>
+              
+            </div>
+          
+          </a>
+
+                 <!--  SERIGRAPHIE  -->
+        <a href="serigraphie.html" class="item">
+                    
+            <img src="img/serigraphie.jpg" alt="Serigraphie, la tête dans les étoiles" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Sérigraphie</h2>
+            
+            <div class="tags">
+              
+                <div class="tag">dessin</div>
+              
+                <div class="tag">graphisme</div>
+              
+            </div>
+          
+          </a>
+      <!-- RELATION DESSIN ——— -->
+        <a href="relation-dessin.html" class="item">
+                    
+              <img src="img/portfolio/miniatures/miniature_rel_dessin.jpg" alt="La Relation Dessin" />
+            
+             <div class="filter"></div>
+             <h2 class="item-title">La Relation | Dessin</h2>
+            
+              <div class="tags">
+                
+                  <div class="tag">graphisme</div>  <div class="tag">dessin</div>
+                  
+              </div>
+          
+          </a>
+     <!-- ———AFFICHES PDJ ——— -->
+        <a href="affiches-pdj.html" class="item">
+                    
+              <img src="img/portfolio/miniatures/miniature_pdj.jpg" alt="Affiches Théâtre du Point du Jour" />
+            
+              <div class="filter"></div>
+              <h2 class="item-title">Affiches pour le théâtre du Point du Jour</h2>
+            
+              <div class="tags">
+                
+                  <div class="tag">graphisme</div>
+                  <div class="tag">dessin</div>
+                  <div class="tag">webdesign</div>
+
+              </div>
+          
+          </a>
+
+      <!-- STOPMO MIXTE ——— -->
+        <a href="stopmo-mix.html" class="item">
+                    
+            <img src="img/culture_dos.gif" alt="Stopmotion techniques mixtes" />
+          
+             <div class="filter"></div>
+             <h2 class="item-title">Stop Motion avec techniques mixtes</h2>
+            
+              <div class="tags">
+              
+                 <div class="tag">animation</div>
+                  <div class="tag">dessin</div>
+                    <div class="tag">video</div>
+              
+              
+                </div>
+          
+          </a>
+     <!-- STOPMO DIGITAL ——— -->
+          <a href="stopmo-futbol.html" class="item">
+                    
+                <img src="img/futbol.gif" alt="Futbol" />
+                
+                <div class="filter"></div>
+                <h2 class="item-title">Stop Motion digital</h2>
+                
+                  <div class="tags">
+                    
+                 <div class="tag">animation</div>
+                  <div class="tag">dessin</div>
+                    <div class="tag">video</div>
+              
+                       </div>
+          
+          </a>
+
+                      <!-- ———CROQUIS ——— -->
+          <a href="croquis.html" class="item">
+                      
+                            <img src="img/portfolio/miniatures/miniature_dessin.jpg" alt="Croquis" />
+            
+              <div class="filter"></div>
+              <h2 class="item-title">Croquis et dessins divers</h2>
+              
+              <div class="tags">
+                
+                  <div class="tag">dessin</div> 
+              </div>
+          
+          </a>
+
+          </div>
+      </div>
+
+   <!-- ———— ARTICLE ———— -->
+    
+     <div class="blog-list-container hidden" id="article-container">
+        <div class="portfolio-items">
+      
+
+          </div>
+      </div>
+
+   <!-- ———— SON ———— -->
+    
+     <div class="blog-list-container hidden" id="son-container">
+        <div class="portfolio-items">
+      
+           <!--  MOMEM  -->
+        <a href="momem.html" class="item">
+                    
+            <img src="img/momem_capture.gif" alt="Museum of Modern Electronic Music - Free Party" />
+          
+            <div class="filter"></div>
+            <h2 class="item-title">Museum of Modern Electronic Music - Free Party</h2>
+          
+            <div class="tags">
+              
+               <div class="tag">graphisme</div>
+              
+              <div class="tag">son</div>
+
+               <div class="tag">video</div>
+
+               <div class="tag">animation</div>
+
+              
+            </div>
+          
+        </a>
+          <!--  MARTINIERE OCCULTE  -->
+        <a href="martiniere-occulte.html" class="item">
+                      
+              <img src="img/symbole_occulte.gif" alt="La Martiniere Occulte.html" />
+            
+              <div class="filter"></div>
+             <h2 class="item-title">La Martinière occulte</h2>
+            
+              <div class="tags">
+                
+                <div class="tag">graphisme</div>
+                  <div class="tag">animation</div>
+                   <div class="tag">son</div>
+                  <div class="tag">video</div>
+                    <div class="tag">dessin</div>
+               </div>
+
+        </a>
+          </div>
+      </div>
+
+   <!-- ———— CODE ———— -->
+    
+     <div class="blog-list-container hidden" id="code-container">
+        <div class="portfolio-items">
+
+           <!--  PUNCHLINE  -->
+        <a href="punchline.html" class="item">
+                    
+            <img src="img/punchline.gif" alt="Punchline" />
+          
+             <div class="filter"></div>
+             <h2 class="item-title">Punchline</h2>
+          
+              <div class="tags">
+              
+                <div class="tag">graphisme</div>  <div class="tag">animation</div>
+                <div class="tag">webdesign</div> <div class="tag">code</div> 
+              </div>
+          
+        </a>
+      
+      <!-- ———PROCESSING ——— -->
+        <a href="processing.html" class="item">
+                    
+            <img src="img/processing2.gif" alt="Processing" />
+            
+            <div class="filter"></div>
+            <h2 class="item-title">Processing</h2>
+            
+            <div class="tags">
+              
+                <div class="tag">code</div>
+
+                 <div class="tag">graphisme</div>
+
+                  <div class="tag">animation</div>
+            </div>
+          
+          </a>
+
+
+          </div>
+      </div>
+
+
+
+
+    <div id="all-items">
+    <div class="portfolio-items">
+
+
+
+
+<!-- ——————————————— TRAVAUX —————————————————— -->
+        
+ <!--  Morphotrope-->
+
+ <a href="morphotrope.html" class="item">
+                  
+  <img src="img/miniatures/morphotrope_miniature.png" alt="a 3d zoetrope combining 3d printinf, laser cutting, a Arduino Uno, a MakeyMakey, Blender and Unity." />
+
+<div class="filter"></div>
+<h2 class="item-title">Morphotrope</h2>
+
+  <div class="tags">
+    
+      <div class="tag">animation</div>  <div class="tag">son</div>
+      <div class="tag">code</div> <div class="tag">graphisme</div> 
+      <div class="tag">video</div> <div class="tag">3d</div> 
+  </div>
+
+</a>   
+
+
+     <!--  Generateur d'histoires-->
+
+      <a href="generateur-histoires.html" class="item">
+                  
+          <img src="img/miniature-generateur-hist.png" alt="Un generateur d'histoire basé sur des sons et des animations aléatoires" />
+        
+        <div class="filter"></div>
+        <h2 class="item-title">Générateur d'histoires</h2>
+        
+          <div class="tags">
+            
+              <div class="tag">animation</div>  <div class="tag">son</div>
+              <div class="tag">code</div> <div class="tag">graphisme</div> 
+          </div>
+        
+      </a>   
+        
+        
+         <!--  Super Escargot -->
+        
+            <a target="_blank" href="superescargot.html" class="item">
+                  
+          <img src="img/miniatureescargot-creditPauline Le Goff.jpg" alt="Une expérience VR dans la peau d'un escargot du futur" />
+        
+        <div class="filter"></div>
+        <h2 class="item-title">SuperEscargot</h2>
+        
+          <div class="tags">
+            
+              <div class="tag">3D</div>  <div class="tag">code</div>
+              <div class="tag">webdesign</div>
+          </div>
+        
+      </a>    
+        
+         <!--  3D -->
+        
+            <a href="blender.html" class="item">
+                  
+          <img src="img/3d.jpg" alt="Des projets divers réalisés sur blender" />
+        
+        <div class="filter"></div>
+        <h2 class="item-title">Bazar 3d</h2>
+        
+          <div class="tags">
+            
+              <div class="tag">3d</div>  <div class="tag">graphisme</div>
+          </div>
+        
+      </a>  
+        
+          <!--  3D -->
+        
+            <a href="saturne.html" class="item">
+                  
+          <img src="img/saturne.png" alt="Une video autour du mot Saturne" />
+        
+        <div class="filter"></div>
+        <h2 class="item-title">Saturne</h2>
+        
+          <div class="tags">
+            
+              <div class="tag">3d</div>  <div class="tag">son</div>
+              <div class="tag">video</div> <div class="tag">graphisme</div>
+          </div>
+        
+      </a>  
+        
+
+    <!--  PUNCHLINE  -->
+
+      <a href="punchline.html" class="item">
+                  
+          <img src="img/punchline.gif" alt="La punchline en politique, spectacle et science : la phrase politique aujourd'hui." />
+        
+        <div class="filter"></div>
+        <h2 class="item-title">Punchline</h2>
+        
+          <div class="tags">
+            
+              <div class="tag">graphisme</div>  <div class="tag">animation</div>
+              <div class="tag">webdesign</div> <div class="tag">code</div> 
+          </div>
+        
+      </a>
+
+    <!--  MOMEM  -->
+
+      <a href="momem.html" class="item">
+                  
+          <img src="img/momem_capture.gif" alt="Museum of Modern Electronic Music - Une exposition sur les Free Party et la communauté techno ;" />
+        
+        <div class="filter"></div>
+        <h2 class="item-title">Museum of Modern Electronic Music - Free Party</h2>
+        
+          <div class="tags">
+            
+             <div class="tag">graphisme</div>
+            
+            <div class="tag">son</div>
+
+             <div class="tag">video</div>
+
+             <div class="tag">animation</div>
+            
+          </div>
+        
+        </a>
+
+
+    <!--  LYON 2020  -->
+
+    
+      <a href="lyon_2020.html" class="item">
+                  
+          <img src="img/logo_lyon_2020.jpg" alt="Lyon 2020 : un travail de signalétique et une application mobile autour d'un évènement sur les rénovations effectuées à Lyon." />
+        
+        <div class="filter"></div>
+        <h2 class="item-title">Lyon 2020</h2>
+        
+          <div class="tags">
+            
+          <div class="tag">graphisme</div>
+            
+              <div class="tag">dessin</div>
+              
+                <div class="tag">animation</div> 
+            
+          </div>
+        
+        </a>
+
+    <!--  MARTINIERE OCCULTE  -->
+
+    
+      <a href="martiniere-occulte.html" class="item">
+                  
+          <img src="img/symbole_occulte.gif" alt="La Martiniere Occulte est un jeu de piste et d'enigmes utilisant la réalité augmentée, autour d'une société secrète ayant existé au sein de l'école de la Martinière Diderot dont le secret le mieux gardé est la clef de la réussite." />
+        
+        <div class="filter"></div>
+        <h2 class="item-title">La Martinière occulte</h2>
+        
+          <div class="tags">
+            
+            <div class="tag">graphisme</div>
+              <div class="tag">animation</div>
+               <div class="tag">son</div>
+              <div class="tag">video</div>
+                <div class="tag">dessin</div>
+          </div>
+        
+        </a>
+
+
+    <!--  SINDBAD  -->
+
+    
+      <a href="sindbad.html" class="item">
+                  
+          <img src="img/marseille.png" alt="Un générique pour une série fictive sur Sindbad le marin" />
+        
+        <div class="filter"></div>
+        <h2 class="item-title">Sindbad à Marseille</h2>
+        
+          <div class="tags">
+            
+              <div class="tag">video</div>
+              <div class="tag">photo</div>
+            
+          </div>
+        
+        </a>
+
+    <!--  LYON-SAINTE  -->
+
+    
+      <a href="lyon-sainte.html" class="item">
+                  
+          <img src="img/taxi.jpg" alt="Lyon - Saint-Étienne, un trajet entre deux villes en photos." />
+        
+        <div class="filter"></div>
+        <h2 class="item-title">Saint-Étienne — Lyon</h2>
+        
+          <div class="tags">
+            
+              <div class="tag">photo</div>
+            <div class="tag">video</div>
+            
+          </div>
+        
+        </a>
+
+    <!--  LINO  -->
+
+    
+      <a href="lino.html" class="item">
+                  
+          <img src="img/lino.jpg" alt="Linogravure. Dyptique et épouvante, la (courte) histoire entre un enfant naïf et sa grand mère cannibale." />
+        
+        <div class="filter"></div>
+        <h2 class="item-title">Linogravure</h2>
+        
+          <div class="tags">
+            
+              <div class="tag">dessin</div>
+            
+              <div class="tag">graphisme</div>
+            
+          </div>
+
+        
+        </a>
+
+    <!--  SERIGRAPHIE  -->
+
+    
+      <a href="serigraphie.html" class="item">
+                  
+          <img src="img/serigraphie.jpg" alt="Serigraphie, la tête dans les étoiles" />
+        
+        <div class="filter"></div>
+        <h2 class="item-title">Sérigraphie</h2>
+        
+          <div class="tags">
+            
+              <div class="tag">dessin</div>
+            
+              <div class="tag">graphisme</div>
+            
+          </div>
+        
+        </a>
+    
+    <!--  RELATION PHOTO  -->
+          <a href="relation-photo.html" class="item">
+                  
+          <img src="img/portfolio/miniatures/miniature_rel_photo.jpg" alt="La Relation | Photo. Une courte série de portraits robots de jeunes." />
+        
+          <div class="filter"></div>
+          <h2 class="item-title">La Relation | Photo</h2>
+          
+            <div class="tags">
+              
+                <div class="tag">graphisme</div>  <div class="tag">photo</div>
+                <div class="tag">animation</div> 
+            </div>
+          
+          </a>
+
+    <!--  RELATION PHOTO  -->
+         <a href="relation-dessin.html" class="item">
+                  
+          <img src="img/portfolio/miniatures/miniature_rel_dessin.jpg" alt="La Relation | Dessin. Un projet de dessin sur les petites et grandes personnalités d'Instagram." />
+        
+          <div class="filter"></div>
+          <h2 class="item-title">La Relation | Dessin</h2>
+          
+          <div class="tags">
+            
+              <div class="tag">graphisme</div>  <div class="tag">dessin</div>
+              
+           </div>
+        
+         </a>
+
+    <!--  PROCESSING  -->        
+
+      <a href="processing.html" class="item">
+                  
+          <img src="img/processing2.gif" alt="Processing, expérimentations avec le logiciel open source, workshop avec Martial Geoffre-Rouland." />
+        
+        <div class="filter"></div>
+        <h2 class="item-title">Processing</h2>
+        
+          <div class="tags">
+            
+              <div class="tag">code</div>
+
+               <div class="tag">graphisme</div>
+              <div class="tag">animation</div>
+            
+          </div>
+        
+        </a>
+
+    <!--  EMIGRE  -->      
+    
+      <a href="emigre.html" class="item">
+                  
+          <img src="img/emigre2.gif" alt="Gif pour la page d'accueil du site de la fonderie Emigre" />
+        
+           <div class="filter"></div>
+           <h2 class="item-title">Gif pour Emigre</h2>
+        
+          <div class="tags">
+            
+              <div class="tag">graphisme</div>
+            
+              <div class="tag">animation</div>
+
+              <div class="tag">webdesign</div>
+            
+          </div>
+        
+           </a>
+
+    <!--  AFFICHES TNBA  -->    
+    
+      <a href="affiches-tnba.html" class="item">
+                  
+          <img src="img/affiche-tnba.jpg" alt="Affiches pour le Théâtre Nationnal de Bordeaux, workshop avec Olivier Chabanis de l'agence Kolle-Bolle." />
+        
+          <div class="filter"></div>
+        <h2 class="item-title">Affiches pour le TNBA</h2>
+         
+          <div class="tags">
+            
+              <div class="tag">graphisme</div>
+              <div class="tag">photo</div>
+
+            
+          </div>
+        
+         </a>
+
+    <!--  AFFICHES PDJ  -->        
+      <a href="affiches-pdj.html" class="item">
+                  
+           <img src="img/portfolio/miniatures/miniature_pdj.jpg" alt="Affiches Théâtre du Point du Jour" />
+        
+        <div class="filter"></div>
+        <h2 class="item-title">Affiches pour le théâtre du Point du Jour</h2>
+        
+          <div class="tags">
+            
+              <div class="tag">graphisme</div>
+              <div class="tag">dessin</div>
+              <div class="tag">webdesign</div>
+
+          </div>
+        
+        </a>
+
+    <!-- STOPMO MIXTE ——— -->
+      <a href="stopmo-mix.html" class="item">
+                  
+          <img src="img/culture_dos.gif" alt="Court film d'animation en stopmotion utilisant des techniques mixtes" />
+        
+        <div class="filter"></div>
+        <h2 class="item-title">Stop Motion avec techniques mixtes</h2>
+        
+          <div class="tags">
+            
+               <div class="tag">animation</div>
+                <div class="tag">dessin</div>
+                  <div class="tag">video</div>
+            
+            
+          </div>
+        
+        </a>
+    
+    <!-- STOPMO DIGITAL ——— -->
+        <a href="stopmo-futbol.html" class="item">
+                  
+          <img src="img/futbol.gif" alt="Court film d'animation réalisé en stop-motion avec du dessin numérique." />
+        
+        <div class="filter"></div>
+        <h2 class="item-title">Stop Motion digital</h2>
+        
+          <div class="tags">
+            
+              <div class="tag">animation</div>
+                <div class="tag">dessin</div>
+                  <div class="tag">video</div>
+            
+            </div>
+        
+          </a>
+
+    <!-- ———PERFORMANCE ——— -->
+      <a href="performance.html" class="item">
+                  
+          <img src="img/performance.gif" alt="Performance absurde et montage vidéo autour du thème du jeu et de la nourriture." />
+        
+        <div class="filter"></div>
+        <h2 class="item-title">Il ne faut pas jouer avec la nourriture | Performance</h2>
+        
+          <div class="tags">
+            
+              <div class="tag">video</div>  <div class="tag">animation</div>
+              <div class="tag">graphisme</div> 
+          </div>
+        
+        </a>
+
+    <!-- ———CROQUIS ——— -->
+         <a href="croquis.html" class="item">
+                  
+         <img src="img/portfolio/miniatures/miniature_dessin.jpg" alt="Quelques dessins effectués ces dernières années." />
+        
+         <div class="filter"></div>
+          <h2 class="item-title">Croquis et dessins divers</h2>
+        
+          <div class="tags">
+            
+              <div class="tag">dessin</div> 
+          </div>
+        
+          </a>
+    
+     
+        
+        
+          
+        
+  </div>
+ </div>
+
+  
+</section>
+
+      </div>
+    </div>
+  </body>
+
+</html>
