@@ -1,0 +1,922 @@
+@import url("https://fonts.googleapis.com/css?family=Roboto|Space+Mono:400,400i,700");
+@import url("https://fonts.googleapis.com/css?family=Karla|Open+Sans|Roboto");
+@import url("https://fonts.googleapis.com/css?family=Karla|Open+Sans|Roboto");
+@import url("https://fonts.googleapis.com/css?family=IBM+Plex+Mono|IBM+Plex+Sans");
+
+/*@font-face {
+    font-family: 'Sporting Grotesque_Regular';
+    src:    url('fonts/Regular/Sporting_Grotesque-Regular_web.eot');
+    src:    url('fonts/Regular/Sporting_Grotesque-Regular_web.eot?#iefix') format('embedded-opentype'),
+            url('fonts/Regular/Sporting_Grotesque-Regular_web.woff') format('woff'),
+            url('fonts/Regular/Sporting_Grotesque-Regular_web.woff2') format('woff2'),
+            url('fonts/Regular/Sporting_Grotesque-Regular_web.ttf') format('truetype'),
+            url('fonts/Regular/Sporting_Grotesque-Regular_web.svg#svgFontName') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+*/
+@font-face {
+  font-family: 'Whyte Inktrap Book';
+  src:    url('fonts/Whyte_Inktrap/TTF/Whyte_Inktrap_Book.ttf') format('truetype') ;        
+  font-weight: normal;
+  font-style: normal;}
+@font-face {
+  font-family: 'Whyte Inktrap Medium';
+  src:    url('fonts/Whyte_Inktrap/TTF/Whyte_Inktrap_Medium.ttf') format('truetype') ;         
+  font-weight: normal;
+  font-style: normal;}
+@font-face {
+    font-family: 'Whyte Inktrap Regular';
+    src:    url('fonts/Whyte_Inktrap/TTF/Whyte_Inktrap_Regular.ttf') format('truetype') ;         
+    font-weight: normal;
+    font-style: normal;} 
+@font-face {
+  font-family: 'Whyte Inktrap Bold';
+  src:    url('fonts/Whyte_Inktrap/TTF/Whyte_Inktrap_Bold.ttf') format('truetype') ;        
+  font-weight: normal;
+  font-style: normal;}
+@font-face {
+  font-family: 'Whyte Inktrap Light';
+  src:    url('fonts/Whyte_Inktrap/TTF/Whyte_Inktrap_Light.ttf') format('truetype') ;
+         
+  font-weight: normal;
+  font-style: normal;
+}
+
+/*@font-face {
+    font-family: 'Sporting Grotesque_Bold';
+    src:    url('fonts/Bold/Sporting_Grotesque-Bold_web.eot');
+    src:    url('fonts/Bold/Sporting_Grotesque-Bold_web.eot?#iefix') format('embedded-opentype'),
+            url('fonts/Bold/Sporting_Grotesque-Bold_web.woff') format('woff'),
+            url('fonts/Bold/Sporting_Grotesque-Bold_web.woff2') format('woff2'),
+            url('fonts/Bold/Sporting_Grotesque-Bold_web.ttf') format('truetype'),
+            url('fonts/Bold/Sporting_Grotesque-Bold_web.svg#svgFontName') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}*/
+
+/*@font-face {
+    font-family: 'Combat';
+    src: url('fonts/combat/Combat.eot');
+    src: url('fonts/combat/Combat.eot?#iefix') format('embedded-opentype'),
+        url('fonts/combat/Combat.woff2') format('woff2'),
+        url('fonts/combat/Combat.woff') format('woff'),
+        url('fonts/combat/Combat.ttf') format('truetype'),
+        url('fonts/combat/Combat.svg#Combat') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}*/
+
+/*@font-face {
+    font-family: 'Bluu';
+    src:    url('fonts/bluu/BluuNext-Bolditalic.otf');
+    font-weight: normal;
+    font-style: normal;
+}*/
+
+@font-face {
+    font-family: 'SerifBabe';
+    src:    url('fonts/serifbabe/Serifbabe-Regular.otf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'MisterPixelTools';
+    src:    url('fonts/misterpixel/Mister-Pixel-Tools.otf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/*@font-face {
+    font-family: 'Resistance';
+    src:url('fonts/resistance/resistance-generale.otf');
+    font-weight: normal;
+    font-style: normal;
+}*/
+
+/* POUR LE BACKGROUND FIXE P5JS */
+
+canvas { position:fixed !important;; top:0; left:0; z-index:1; }
+/*#contenu { position:relative; z-index:2; }*/
+
+
+/*hyperlink{
+    font-family: combat;
+}*/
+body {
+font-family: 'Whyte Inktrap Light';
+  font-size: 16px;
+  color: black; 
+cursor: url('cursor.png'), auto;
+cursor: url('cursor.png'), pointer;
+cursor: url('cursor.png'), default;
+}
+
+h1, h2, h3, h4, h5, h6 {
+font-family: 'Whyte Inktrap Regular';
+    /*color: lightcoral;*/
+}
+
+  .ag{
+    font-family: 'Whyte Inktrap Medium', !important;
+      /*color:cornflowerblue;*/
+      /* text-shadow: 2px 2px #0033ff !important; */
+      
+     
+  }
+   .nom{
+    line-height: 1.6em;
+    letter-spacing: normal, !important;
+   font-family: 'Whyte Inktrap Light' !important;
+       color:black;
+  }
+
+/* -------- CONTENT HOVER --------------*/
+
+.oeil:after{
+    content:'89';}
+
+.oeil:hover:after{
+    content:'67';}
+
+
+
+/* ------------------------------------------ */
+
+h1 {
+  font-size: 36px; }
+
+h2 {
+	
+  font-size: 28px; }
+
+h3 {
+  font-size: 24px;
+  line-height: 34px; }
+
+h4, h5, h6 {
+  line-height: 30px;
+  font-size: 20px; }
+
+p {
+  line-height: 26px;
+color: black; 
+background-color: white;}
+
+a {
+  color: black; }
+
+p a {
+  color: black;
+  border-bottom: 3px solid #000000;
+  text-decoration: none;
+  padding: 1px; }
+
+
+.symbole{
+    
+    font-family:'MisterPixelTools';
+   /* font-size: 40px;*/
+}
+header {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  padding: 18px 10px;
+  font-family: 'Whyte Inktrap Light', sans-serif;
+  margin-bottom: 30px; }
+  @media only screen and (max-width: 568px) {
+    header {
+      padding-bottom: 24px; } }
+  header h1 {
+    position: relative; }
+    @media only screen and (max-width: 568px) {
+      header h1 {
+        left: -150px; } }
+
+ header h1 .s {
+      color: #FF6666;
+      font-size: 3em;
+      position: absolute;
+      top: -10px;
+      left: 0px;
+      z-index: 1;
+      -webkit-transition: -webkit-transform .5s ease-in-out;
+      transition: -webkit-transform .5s ease-in-out;
+      transition: transform .5s ease-in-out;
+      transition: transform .5s ease-in-out, -webkit-transform .5s ease-in-out; }
+      @media only screen and (max-width: 568px) {
+        header h1 .s {
+          font-size: 3em;
+          top: -20px;
+          left: 0px; } }
+
+          @media only screen and (min-width: 568px) and (max-width: 868px) {
+           header h1 .s {
+              font-size: 3em;
+              top: -10px;
+              left: 0px; } }
+
+  header h1 .first {
+      font-size: 1.2em;
+      left: 140px;
+      position: relative; }
+      @media only screen and (max-width: 568px) {
+        header h1 .first {
+          font-size: 1.2em;
+          top: -12px;
+          left: 0px; } }
+
+      @media only screen and (min-width: 568px) and (max-width: 868px) {
+        header h1 .first {
+          font-size: 1.2em;
+          top: -10px;
+          left: 0px; } }
+    
+          
+    header h1 .first, header h1 .last {
+      font-family: 'Whyte Inktrap Light';
+      z-index: 2; }
+    header h1 .last {
+      position: absolute;
+      font-size: 1.2em;
+      left: 140px;
+      top: 40px; }
+      @media only screen and (max-width: 568px) {
+        header h1 .last {
+          font-size: 1.2em;
+          left: 0px;
+          top: 12px; } }
+
+          @media only screen and (min-width: 568px) and (max-width: 868px) {
+            header h1 .last {
+              font-size: 1.2em;
+              top: 20px;
+              left: 0px; } }
+
+
+    header h1:hover .s {
+      -webkit-transform: rotate(-30deg);
+              transform: rotate(-30deg); }
+
+header a, nav a {
+  text-decoration: none; }
+
+nav {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center; }
+  @media only screen and (max-width: 568px) {
+    nav {
+      position: absolute;
+      top: 10px;
+      right: 10px; } }
+  nav ul {
+  	font-family: 'Whyte Inktrap Regular';
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex; }
+    @media only screen and (max-width: 568px) {
+      nav ul {
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+            -ms-flex-direction: column;
+                flex-direction: column; } }
+    nav ul li {
+      margin-right: 30px;
+      position: relative;
+      font-size: 24px; }
+      @media only screen and (max-width: 568px) {
+        nav ul li {
+          margin-bottom: 10px;
+          margin-right: 0;
+          font-size: 12px; } }
+      @media only screen and (min-width: 568px) and (max-width: 868px) {
+        nav ul li {
+          margin-right: 20px;
+          font-size: 15px; } }
+      nav ul li:after {
+        position: absolute;
+        content: "";
+        width: 0px;
+        height: 7px;
+        left: 0;
+        top: 50%;
+        z-index: -1;
+        -webkit-transition: width .5s ease-in-out;
+        transition: width .5s ease-in-out; }
+      nav ul li:nth-of-type(1):after {
+        background-color: #0033FF; }
+      nav ul li:nth-of-type(2):after {
+        background-color: #99FFCC; }
+      nav ul li:nth-of-type(3):after {
+        background-color: #FF6666; }
+      nav ul li:nth-of-type(4):after {
+        background-color: #0033FF; }
+      nav ul li:nth-of-type(5):after {
+        background-color: #99FFCC; }
+      nav ul li:hover:after {
+        width: 100%; }
+
+@media (max-width: 670px) {
+  header {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+                -ms-grid-row-align: center;
+            align-items: center; }
+    header h1 {
+      margin-bottom: 10px;
+      font-size: 26px; } }
+
+.resume{
+ color: #0033FF !important;
+ font-size: 3em;
+}
+      
+.content {
+  width: 100%;
+  padding: 18px 10px;
+  box-sizing: border-box; }
+
+.contact {
+  max-width: 1000px;
+  margin: 30px auto; }
+  @media only screen and (min-width: 568px) and (max-width: 868px) {
+    .contact {
+      padding: 0 20px; } }
+  .contact section:last-child {
+    margin-top: 36px; }
+  .contact section h2 {
+    font-size: 32px;
+    margin-bottom: 12px; }
+    @media only screen and (max-width: 568px) {
+      .contact section h2 {
+        font-size: 24px; } }
+  .contact section p {
+    margin-bottom: 18px;
+    font-style: italic;
+    margin-left: 24px;
+font-family: 'Whyte Inktrap Light';
+    font-size: 16px; }
+    @media only screen and (max-width: 568px) {
+      .contact section p {
+        line-height: 20px;
+        padding-right: 10px; } }
+  .contact section ul {
+    margin-left: 24px; }
+    .contact section ul li {
+      margin-bottom: 14px; }
+    .contact section ul a {
+      text-decoration: none; }
+    .contact section ul i {
+      margin-right: 8px; }
+  .contact section form {
+    margin-left: 24px;
+    margin-top: 18px; }
+    .contact section form label {
+      display: block;
+      margin-bottom: 8px; }
+    .contact section form input[type="email"] {
+      border: 1px solid black;
+      padding: 3px 4px;
+      font-size: 14px;
+      min-width: 250px; }
+      @media only screen and (max-width: 568px) {
+        .contact section form input[type="email"] {
+          min-width: 150px; } }
+    .contact section form input[type="submit"] {
+      border: 1px solid black;
+      background-color: #FF6666;
+      color: black;
+      padding: 5px 7px;
+      position: relative;
+      top: -1px;
+      left: -6px;
+      height: 25px;
+      -webkit-transition: background-color .3s ease-in-out;
+      transition: background-color .3s ease-in-out; }
+      .contact section form input[type="submit"]:hover {
+        background-color: #99FFCC;
+       /* cursor: pointer; */}
+
+.defs-only {
+  display: none; }
+
+.homepage {
+  max-width: 750px;
+  margin: 0 auto;
+font-family: 'MisterPixelTools', monospace;
+  font-weight: bold;
+  position: relative; }
+  .homepage .letter {
+    font-size: 288px; }
+    @media only screen and (max-width: 568px) {
+      .homepage .letter {
+        font-size: 200px; } }
+  .homepage .text {
+    color: black;
+    font-size: 18px;
+    line-height: 26px;
+    position: absolute;
+    max-width: 298px; }
+  .homepage .top, .homepage .mid, .homepage .bottom {
+    position: relative; }
+  .homepage .top {
+    margin-top: 60px; }
+    @media only screen and (max-width: 568px) {
+      .homepage .top {
+        margin-top: 0; } }
+    @media only screen and (min-width: 568px) and (max-width: 868px) {
+      .homepage .top {
+        margin-left: 100px; } }
+    .homepage .top .letter {
+      color: #99FFCC; }
+    .homepage .top .text {
+      top: 120px;
+      left: 100px; }
+      @media only screen and (max-width: 568px) {
+        .homepage .top .text {
+          top: 60px; } }
+  .homepage .mid {
+    margin-top: 50px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: end;
+        -ms-flex-pack: end;
+            justify-content: flex-end; }
+    @media only screen and (min-width: 568px) and (max-width: 868px) {
+      .homepage .mid {
+        margin-right: 100px; } }
+    .homepage .mid .letter {
+      color: #0033FF; }
+    .homepage .mid .text {
+      top: 140px;
+      right: 70px;
+      text-align: right; }
+      @media only screen and (max-width: 568px) {
+        .homepage .mid .text {
+          top: 70px; } }
+  .homepage .bottom {
+    margin-top: 100px; }
+    @media only screen and (min-width: 568px) and (max-width: 868px) {
+      .homepage .bottom {
+        margin-left: 100px; } }
+    .homepage .bottom img {
+      width: 250px;
+      height: 250px; }
+    .homepage .bottom .filter {
+      position: absolute;
+      top: -5px;
+      left: -5px;
+      width: 261px;
+      height: 261px;
+      opacity: .63;
+      background-color: #FF6666; }
+  .homepage .confetti > * {
+    position: absolute; }
+    .homepage .confetti > * .symbol {
+      font-family: "MisterPixelTools", sans-serif;
+      font-size: 72px;
+      position: absolute; }
+    .homepage .confetti > * .text {
+      position: absolute;
+font-family: 'MisterPixelTools', sans-serif;
+      font-size: 18px;
+      font-weight: normal;
+      letter-spacing: 2px; }
+/*c-1 = la colonne de gauche | c-3 = la colonne de droite*/
+  .homepage .confetti .c-1 {
+    top: 80px;
+    right: 70px; }
+    @media only screen and (max-width: 568px) {
+      .homepage .confetti .c-1 {
+        top: 160px; } }
+    @media only screen and (min-width: 568px) and (max-width: 868px) {
+      .homepage .confetti .c-1 {
+        right: 120px;
+        top: 0; } }
+    .homepage .confetti .c-1 .symbol {
+      color: #99FFCC; }
+    .homepage .confetti .c-1 .text {
+      color: #0033FF;
+      -webkit-transform: rotate(-90deg);
+              transform: rotate(-90deg);
+      top: 40px;
+      right: -90px; }
+  .homepage .confetti .c-2 {
+    top: 600px;
+    right: -30px; }
+    @media only screen and (max-width: 568px) {
+      .homepage .confetti .c-2 {
+        right: 30px; } }
+    @media only screen and (min-width: 568px) and (max-width: 868px) {
+      .homepage .confetti .c-2 {
+        right: 80px;
+        top: 700px; } }
+    .homepage .confetti .c-2 .symbol {
+      color: #FF6666; }
+    .homepage .confetti .c-2 .text {
+      color: #99FFCC;
+      -webkit-transform: scale(-1, 1);
+              transform: scale(-1, 1);
+      top: 10px;
+      right: -30px; }
+  .homepage .confetti .c-3 {
+    top: 350px;
+    left: 0px; }
+    @media only screen and (max-width: 568px) {
+      .homepage .confetti .c-3 {
+        top: 240px; } }
+    @media only screen and (min-width: 568px) and (max-width: 868px) {
+      .homepage .confetti .c-3 {
+        left: 40px; } }
+    .homepage .confetti .c-3 .symbol {
+      color: #0033FF; }
+    .homepage .confetti .c-3 .text {
+      color: #99FFCC;
+      -webkit-transform: scale(-1, 1);
+              transform: scale(-1, 1);
+      top: 20px;
+      right: -70px; }
+
+.now {
+  max-width: 830px;
+  margin: 0 auto;
+  margin-top: 50px; }
+  @media only screen and (min-width: 568px) and (max-width: 868px) {
+    .now {
+      padding: 0 20px; } }
+  @media only screen and (max-width: 568px) {
+    .now {
+      margin-top: 16px; } }
+  .now h2 {
+font-family: 'Whyte Inktrap Light';
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 24px;
+    margin-bottom: 8px; }
+    @media only screen and (max-width: 568px) {
+      .now h2 {
+        font-size: 21px; } }
+  .now .now-what {
+    margin-bottom: 30px;
+    font-style: italic;
+font-family: 'Whyte Inktrap Light';
+      margin-left: 100px; }
+    @media only screen and (max-width: 568px) {
+      .now .now-what {
+        margin-left: 15px; } }
+  .now li {
+    list-style-type: disc;
+    margin-bottom: 18px;
+    margin-left: 36px; }
+  .now ul {
+    margin-bottom: 40px;
+    margin-left: 100px; }
+    @media only screen and (max-width: 568px) {
+      .now ul {
+        margin-left: 15px;
+        padding-right: 15px; } }
+  .now p {
+    margin-left: 100px;
+   font-family: 'MisterPixel', monospace;
+   }
+    @media only screen and (max-width: 568px) {
+      .now p {
+        margin-left: 15px; } }
+
+.portfolio-index {
+  max-width: 1100px;
+  margin: 0 auto;
+  margin-top: 40px; }
+  @media only screen and (max-width: 568px) {
+    .portfolio-index {
+      margin-top: 10px; } }
+  .portfolio-index p {
+    margin-bottom: 12px;
+font-family: 'Whyte Inktrap Light';
+      font-size: 24px;
+    line-height: 36px;
+    font-weight: bold; }
+    @media only screen and (max-width: 568px) {
+      .portfolio-index p {
+        font-size: 21px; } }
+  .portfolio-index .filter-row {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    margin-bottom: 40px; }
+    @media only screen and (max-width: 868px) {
+      .portfolio-index .filter-row {
+        -webkit-box-align: start;
+            -ms-flex-align: start;
+                    -ms-grid-row-align: flex-start;
+                align-items: flex-start; } }
+    .portfolio-index .filter-row h2 {
+      font-size: 18px;
+      margin-right: 16px; }
+  .portfolio-index ul.tag-list {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex; }
+    @media only screen and (max-width: 868px) {
+      .portfolio-index ul.tag-list {
+        -ms-flex-wrap: wrap;
+            flex-wrap: wrap; } }
+    .portfolio-index ul.tag-list li {
+font-family: 'Whyte Inktrap Light';
+        color: black;
+      border: 1px solid black;
+      padding: 6px;
+      font-size: 12px;
+      -webkit-transition: background-color .2s ease-in-out;
+      transition: background-color .2s ease-in-out; }
+      @media only screen and (max-width: 868px) {
+        .portfolio-index ul.tag-list li {
+          margin-bottom: 12px; } }
+      .portfolio-index ul.tag-list li:hover {
+        /*cursor: pointer; */}
+      .portfolio-index ul.tag-list li:not(:last-child) {
+        margin-right: 6px; }
+      .portfolio-index ul.tag-list li:hover:nth-child(3n - 1), .portfolio-index ul.tag-list li.active:nth-child(3n - 1) {
+        background-color: #99FFCC; }
+      .portfolio-index ul.tag-list li:hover:nth-child(3n + 0), .portfolio-index ul.tag-list li.active:nth-child(3n + 0) {
+        background-color: #0033FF; }
+      .portfolio-index ul.tag-list li:hover:nth-child(3n + 1), .portfolio-index ul.tag-list li.active:nth-child(3n + 1) {
+        background-color: #FF6666; }
+      .portfolio-index ul.tag-list li a {
+        text-decoration: none; }
+  .portfolio-index .portfolio-items {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap; }
+  .portfolio-index .item {
+    width: calc(50% - 30px);
+    margin-bottom: 30px;
+    height: 300px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    position: relative; }
+    @media only screen and (max-width: 868px) {
+      .portfolio-index .item {
+        height: 200px; } }
+    @media only screen and (max-width: 568px) {
+      .portfolio-index .item {
+        width: 100%; } }
+    .portfolio-index .item:nth-child(3n - 1) {
+     border: 3px solid white;}
+      .portfolio-index .item:nth-child(3n - 1) .filter {
+       background-color: #99FFCC;}
+    .portfolio-index .item:nth-child(3n + 0) {
+     border: 3px solid white; }
+      .portfolio-index .item:nth-child(3n + 0) .filter {
+       background-color: #0033FF; }
+    .portfolio-index .item:nth-child(3n + 1) {
+      border: 3px solid white; }
+      .portfolio-index .item:nth-child(3n + 1) .filter {
+       background-color: #FF6666; }
+    @media only screen and (min-width: 568px) {
+      .portfolio-index .item:nth-child(2n - 1) {
+        margin-right: 30px; } }
+    .portfolio-index .item:hover .filter {
+      -webkit-animation: slide .4s ease-in-out forwards;
+              animation: slide .4s ease-in-out forwards; }
+@-webkit-keyframes slide {
+  from {
+    width: 0; }
+  to {
+    width: 100%; } }
+@keyframes slide {
+  from {
+    width: 0; }
+  to {
+    width: 100%; } }
+    .portfolio-index .item:hover h2 {
+    	font-family: 'Whyte Inktrap Light';
+
+      -webkit-animation: .1s .4s fadeIn ease-in-out forwards;
+              animation: .1s .4s fadeIn ease-in-out forwards; }
+@-webkit-keyframes fadeIn {
+  from {
+    opacity: 0; }
+  to {
+    opacity: 1; } }
+@keyframes fadeIn {
+  from {
+    opacity: 0; }
+  to {
+    opacity: 1; } }
+    .portfolio-index .item .filter {
+      width: 0;
+      height: 100%;
+      position: absolute;
+      top: 0;
+      left: 0;
+      opacity: .9; }
+    .portfolio-index .item img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      -o-object-fit: cover;
+         object-fit: cover;
+      -o-object-position: center;
+         object-position: center;
+      filter: grayscale(0%);
+      -webkit-filter: grayscale(0%); }
+    .portfolio-index .item h2 {
+      text-align: center;
+      opacity: 0;
+      text-decoration: none;
+      max-width: 80%;
+      font-size: 24px;
+      line-height: 29px; }
+    .portfolio-index .item .tags {
+      position: absolute;
+      bottom: 4px;
+      right: 4px;
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex; }
+      .portfolio-index .item .tags .tag {
+        color: black;
+        background-color: white;
+        padding: 6px;
+font-family: 'Whyte Inktrap Light';
+          font-size: 12px;
+        border: 1px solid black; }
+        .portfolio-index .item .tags .tag:not(:last-child) {
+          margin-right: 4px; }
+
+.blog-list-container, #all-items {
+  -webkit-transition: all .3s ease-in-out;
+  transition: all .3s ease-in-out; }
+  .blog-list-container .portfolio-items, #all-items .portfolio-items {
+    -webkit-transition: all .3s ease-in-out;
+    transition: all .3s ease-in-out; }
+    .blog-list-container .portfolio-items .item, #all-items .portfolio-items .item {
+      -webkit-transition: all .3s ease-in-out;
+      transition: all .3s ease-in-out; }
+
+.hidden {
+  max-height: 0px;
+  opacity: 0; }
+  .hidden .portfolio-items {
+    max-height: 0px;
+    opacity: 0; }
+  .hidden .item {
+    max-height: 0px;
+    opacity: 0;
+    margin-bottom: 0; }
+
+.speaker-info {
+  max-width: 550px;
+  margin: 30px auto 0px; }
+  .speaker-info h2 {
+font-family: 'Whyte Inktrap Light';
+      font-size: 24px;
+    letter-spacing: 2px;
+    line-height: 36px;
+    font-weight: bold;
+    margin-bottom: 20px; }
+    @media only screen and (max-width: 568px) {
+      .speaker-info h2 {
+        font-size: 22px;
+        line-height: 26px;
+        letter-spacing: 1px; } }
+  .speaker-info h3 {
+    font-size: 20px;
+    font-style: italic;
+font-family: 'Whyte Inktrap Light';
+      line-height: 24px;
+    margin-left: 25px;
+    margin-bottom: 10px; }
+    @media only screen and (max-width: 568px) {
+      .speaker-info h3 {
+        font-size: 16px;
+        line-height: 20px; } }
+    .speaker-info h3 + h3 {
+      margin-top: 20px; }
+    .speaker-info h3 + p {
+      margin-top: 20px; }
+  .speaker-info ul {
+    list-style-type: disc;
+    margin-left: 34px;
+    margin-bottom: 30px; }
+    .speaker-info ul li {
+      line-height: 1.5; }
+  .speaker-info p {
+  font-family: 'Whyte Inktrap Light';
+    font-size: 18px;
+    line-height: 21px;
+    margin-left: 50px;
+    margin-bottom: 20px; }
+    @media only screen and (max-width: 568px) {
+      .speaker-info p {
+        margin-left: 25px;
+        font-size: 16px;
+        line-height: 20px;
+        padding-right: 15px; } }
+    .speaker-info p + h2 {
+      margin-top: 20px; }
+  .speaker-info .photos {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap; }
+    .speaker-info .photos a {
+      margin: 5px;
+      width: 250px;
+      height: 167px; }
+      .speaker-info .photos a:nth-child(3n - 1) {
+        border: 4px solid #99FFCC; }
+      .speaker-info .photos a:nth-child(3n + 0) {
+        border: 4px solid #0033FF; }
+      .speaker-info .photos a:nth-child(3n + 1) {
+        border: 4px solid #FF6666; }
+      .speaker-info .photos a img {
+        -o-object-fit: cover;
+           object-fit: cover;
+        -o-object-position: center;
+           object-position: center;
+        width: 100%;
+        height: 100%; }
+
+.portfolio-item {
+  max-width: 1000px;
+  margin: 20px auto; }
+  .portfolio-item h2 {
+    font-weight: bold;
+    margin-bottom: 30px; }
+    @media only screen and (max-width: 568px) {
+      .portfolio-item h2 {
+        font-size: 20px; } }
+  .portfolio-item h3 {
+    margin-bottom: 20px; }
+    @media only screen and (max-width: 568px) {
+      .portfolio-item h3 {
+        font-size: 18px;
+        line-height: 24px; } }
+  .portfolio-item h4 {
+    margin-bottom: 20px; }
+    @media only screen and (max-width: 568px) {
+      .portfolio-item h4 {
+        font-size: 17px;
+        line-height: 22px; } }
+  @media only screen and (max-width: 568px) {
+    .portfolio-item p {
+      font-size: 15px;
+      line-height: 22px; } }
+  .portfolio-item img.main-image {
+    margin-bottom: 30px; }
+    @media only screen and (max-width: 568px) {
+      .portfolio-item img.main-image {
+        max-width: 100%;
+        height: auto; } }
+    @media only screen and (min-width: 568px) and (max-width: 868px) {
+      .portfolio-item img.main-image {
+        max-width: 100%;
+        max-height: 200px;
+        width: auto; } }
+    @media only screen and (min-width: 868px) {
+      .portfolio-item img.main-image {
+        max-height: 400px;
+        width: auto; } }
+
+.background{
+    
+     position: fixed;
+	   
+}
+
+
+
+body {
+
+    background-color: white; }

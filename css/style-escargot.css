@@ -1,0 +1,50 @@
+@font-face {
+    font-family: 'MisterPixel';
+    src:    url('fonts/serifbabe/Serifbabe-Regular.otf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body{
+
+background-color: black;}
+
+h1, h2, h3, h4, h5, h6, p {
+font-family: 'MisterPixel', monospace;
+    /*color: lightcoral;*/
+}
+
+h5:hover{
+	color:black;
+}
+
+button{
+	border: solid white 3px;
+  background-color: black;
+  color:white;
+}
+button:hover{
+	color: black !important;
+  background-color: white;
+	border-color: solid black 3px;
+}
+
+.button{
+  border: solid white 3px;
+  background-color: black;
+  color:white;
+}
+.button:hover{
+  color: black !important;
+  background-color: white;
+  border-color: solid black 3px;
+}
+h4, h5, h6 {
+  line-height: 30px;
+  font-size: 20px; 
+color: white;}
+
+p {
+  line-height: 26px; 
+color: white;}
+
