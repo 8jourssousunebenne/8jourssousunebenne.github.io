@@ -515,7 +515,7 @@ font-family: 'CothamSans';
         padding-right: 15px; } }
   .now p {
     margin-left: 100px;
-   font-family: 'MisterPixel', monospace;
+   font-family: 'CothamSans';
    }
     @media only screen and (max-width: 568px) {
       .now p {
