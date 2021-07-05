@@ -1,7 +1,6 @@
-@import url("https://fonts.googleapis.com/css?family=Roboto|Space+Mono:400,400i,700");
-@import url("https://fonts.googleapis.com/css?family=Karla|Open+Sans|Roboto");
-@import url("https://fonts.googleapis.com/css?family=Karla|Open+Sans|Roboto");
-@import url("https://fonts.googleapis.com/css?family=IBM+Plex+Mono|IBM+Plex+Sans");
+
+@import "plyr.css";
+@import url("https://cdn.plyr.io/3.6.8/plyr.css");
 
 /*@font-face {
     font-family: 'Sporting Grotesque_Regular';
@@ -16,69 +15,10 @@
 }
 */
 @font-face {
-  font-family: 'Whyte Inktrap Book';
-  src:    url('fonts/Whyte_Inktrap/TTF/Whyte_Inktrap_Book.ttf') format('truetype') ;        
-  font-weight: normal;
-  font-style: normal;}
-@font-face {
-  font-family: 'Whyte Inktrap Medium';
-  src:    url('fonts/Whyte_Inktrap/TTF/Whyte_Inktrap_Medium.ttf') format('truetype') ;         
-  font-weight: normal;
-  font-style: normal;}
-@font-face {
-    font-family: 'Whyte Inktrap Regular';
-    src:    url('fonts/Whyte_Inktrap/TTF/Whyte_Inktrap_Regular.ttf') format('truetype') ;         
-    font-weight: normal;
-    font-style: normal;} 
-@font-face {
-  font-family: 'Whyte Inktrap Bold';
-  src:    url('fonts/Whyte_Inktrap/TTF/Whyte_Inktrap_Bold.ttf') format('truetype') ;        
-  font-weight: normal;
-  font-style: normal;}
-@font-face {
-  font-family: 'Whyte Inktrap Light';
-  src:    url('fonts/Whyte_Inktrap/TTF/Whyte_Inktrap_Light.ttf') format('truetype') ;
-         
+  font-family: 'CothamSans';
+  src: url('fonts/CothamSans.otf');
   font-weight: normal;
   font-style: normal;
-}
-
-/*@font-face {
-    font-family: 'Sporting Grotesque_Bold';
-    src:    url('fonts/Bold/Sporting_Grotesque-Bold_web.eot');
-    src:    url('fonts/Bold/Sporting_Grotesque-Bold_web.eot?#iefix') format('embedded-opentype'),
-            url('fonts/Bold/Sporting_Grotesque-Bold_web.woff') format('woff'),
-            url('fonts/Bold/Sporting_Grotesque-Bold_web.woff2') format('woff2'),
-            url('fonts/Bold/Sporting_Grotesque-Bold_web.ttf') format('truetype'),
-            url('fonts/Bold/Sporting_Grotesque-Bold_web.svg#svgFontName') format('svg');
-    font-weight: normal;
-    font-style: normal;
-}*/
-
-/*@font-face {
-    font-family: 'Combat';
-    src: url('fonts/combat/Combat.eot');
-    src: url('fonts/combat/Combat.eot?#iefix') format('embedded-opentype'),
-        url('fonts/combat/Combat.woff2') format('woff2'),
-        url('fonts/combat/Combat.woff') format('woff'),
-        url('fonts/combat/Combat.ttf') format('truetype'),
-        url('fonts/combat/Combat.svg#Combat') format('svg');
-    font-weight: normal;
-    font-style: normal;
-}*/
-
-/*@font-face {
-    font-family: 'Bluu';
-    src:    url('fonts/bluu/BluuNext-Bolditalic.otf');
-    font-weight: normal;
-    font-style: normal;
-}*/
-
-@font-face {
-    font-family: 'SerifBabe';
-    src:    url('fonts/serifbabe/Serifbabe-Regular.otf');
-    font-weight: normal;
-    font-style: normal;
 }
 
 @font-face {
@@ -88,47 +28,37 @@
     font-style: normal;
 }
 
-/*@font-face {
-    font-family: 'Resistance';
-    src:url('fonts/resistance/resistance-generale.otf');
-    font-weight: normal;
-    font-style: normal;
-}*/
-
-/* POUR LE BACKGROUND FIXE P5JS */
-
+/* POUR LE BACKGROUND P5JS */
 canvas { position:fixed !important;; top:0; left:0; z-index:1; }
 /*#contenu { position:relative; z-index:2; }*/
 
 
-/*hyperlink{
-    font-family: combat;
-}*/
+/*hyperlink{font-family: combat;}*/
+
 body {
-font-family: 'Whyte Inktrap Light';
+font-family: 'CothamSans';
   font-size: 16px;
   color: black; 
-cursor: url('cursor.png'), auto;
+/* cursor: url('cursor.png'), auto;
 cursor: url('cursor.png'), pointer;
-cursor: url('cursor.png'), default;
+cursor: url('cursor.png'), default; */
 }
 
 h1, h2, h3, h4, h5, h6 {
-font-family: 'Whyte Inktrap Regular';
+font-family: 'CothamSans';
     /*color: lightcoral;*/
 }
 
-  .ag{
-    font-family: 'Whyte Inktrap Medium', !important;
+.ag{
+    font-family: 'CothamSans', !important;
       /*color:cornflowerblue;*/
-      /* text-shadow: 2px 2px #0033ff !important; */
-      
-     
-  }
-   .nom{
+      /* text-shadow: 2px 2px #0033ff !important; */  
+}
+
+.nom{
     line-height: 1.6em;
     letter-spacing: normal, !important;
-   font-family: 'Whyte Inktrap Light' !important;
+   font-family: 'CothamSans' !important;
        color:black;
   }
 
@@ -141,14 +71,12 @@ font-family: 'Whyte Inktrap Regular';
     content:'67';}
 
 
-
 /* ------------------------------------------ */
 
 h1 {
   font-size: 36px; }
 
 h2 {
-	
   font-size: 28px; }
 
 h3 {
@@ -173,12 +101,11 @@ p a {
   text-decoration: none;
   padding: 1px; }
 
-
-.symbole{
-    
+.symbole{   
     font-family:'MisterPixelTools';
    /* font-size: 40px;*/
 }
+
 header {
   display: -webkit-box;
   display: -ms-flexbox;
@@ -187,7 +114,7 @@ header {
       -ms-flex-pack: justify;
           justify-content: space-between;
   padding: 18px 10px;
-  font-family: 'Whyte Inktrap Light', sans-serif;
+  font-family: 'CothamSans', sans-serif;
   margin-bottom: 30px; }
   @media only screen and (max-width: 568px) {
     header {
@@ -239,7 +166,7 @@ header {
     
           
     header h1 .first, header h1 .last {
-      font-family: 'Whyte Inktrap Light';
+      font-family: 'CothamSans';
       z-index: 2; }
     header h1 .last {
       position: absolute;
@@ -279,7 +206,7 @@ nav {
       top: 10px;
       right: 10px; } }
   nav ul {
-  	font-family: 'Whyte Inktrap Regular';
+  	font-family: 'CothamSans';
     display: -webkit-box;
     display: -ms-flexbox;
     display: flex; }
@@ -367,7 +294,7 @@ nav {
     margin-bottom: 18px;
     font-style: italic;
     margin-left: 24px;
-font-family: 'Whyte Inktrap Light';
+font-family: 'CothamSans';
     font-size: 16px; }
     @media only screen and (max-width: 568px) {
       .contact section p {
@@ -562,7 +489,7 @@ font-family: 'MisterPixelTools', sans-serif;
     .now {
       margin-top: 16px; } }
   .now h2 {
-font-family: 'Whyte Inktrap Light';
+font-family: 'CothamSans';
     font-weight: bold;
     letter-spacing: 2px;
     font-size: 24px;
@@ -573,7 +500,7 @@ font-family: 'Whyte Inktrap Light';
   .now .now-what {
     margin-bottom: 30px;
     font-style: italic;
-font-family: 'Whyte Inktrap Light';
+font-family: 'CothamSans';
       margin-left: 100px; }
     @media only screen and (max-width: 568px) {
       .now .now-what {
@@ -606,7 +533,7 @@ font-family: 'Whyte Inktrap Light';
       margin-top: 10px; } }
   .portfolio-index p {
     margin-bottom: 12px;
-font-family: 'Whyte Inktrap Light';
+font-family: 'CothamSans';
       font-size: 24px;
     line-height: 36px;
     font-weight: bold; }
@@ -639,7 +566,7 @@ font-family: 'Whyte Inktrap Light';
         -ms-flex-wrap: wrap;
             flex-wrap: wrap; } }
     .portfolio-index ul.tag-list li {
-font-family: 'Whyte Inktrap Light';
+font-family: 'CothamSans';
         color: black;
       border: 1px solid black;
       padding: 6px;
@@ -716,7 +643,7 @@ font-family: 'Whyte Inktrap Light';
   to {
     width: 100%; } }
     .portfolio-index .item:hover h2 {
-    	font-family: 'Whyte Inktrap Light';
+    	font-family: 'CothamSans';
 
       -webkit-animation: .1s .4s fadeIn ease-in-out forwards;
               animation: .1s .4s fadeIn ease-in-out forwards; }
@@ -767,7 +694,7 @@ font-family: 'Whyte Inktrap Light';
         color: black;
         background-color: white;
         padding: 6px;
-font-family: 'Whyte Inktrap Light';
+font-family: 'CothamSans';
           font-size: 12px;
         border: 1px solid black; }
         .portfolio-index .item .tags .tag:not(:last-child) {
@@ -798,7 +725,7 @@ font-family: 'Whyte Inktrap Light';
   max-width: 550px;
   margin: 30px auto 0px; }
   .speaker-info h2 {
-font-family: 'Whyte Inktrap Light';
+font-family: 'CothamSans';
       font-size: 24px;
     letter-spacing: 2px;
     line-height: 36px;
@@ -812,7 +739,7 @@ font-family: 'Whyte Inktrap Light';
   .speaker-info h3 {
     font-size: 20px;
     font-style: italic;
-font-family: 'Whyte Inktrap Light';
+font-family: 'CothamSans';
       line-height: 24px;
     margin-left: 25px;
     margin-bottom: 10px; }
@@ -831,7 +758,7 @@ font-family: 'Whyte Inktrap Light';
     .speaker-info ul li {
       line-height: 1.5; }
   .speaker-info p {
-  font-family: 'Whyte Inktrap Light';
+  font-family: 'CothamSans';
     font-size: 18px;
     line-height: 21px;
     margin-left: 50px;
