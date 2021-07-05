@@ -32,7 +32,6 @@
 canvas { position:fixed !important;; top:0; left:0; z-index:1; }
 /*#contenu { position:relative; z-index:2; }*/
 
-
 /*hyperlink{font-family: combat;}*/
 
 body {
@@ -292,7 +291,6 @@ nav {
         font-size: 24px; } }
   .contact section p {
     margin-bottom: 18px;
-    font-style: italic;
     margin-left: 24px;
 font-family: 'CothamSans';
     font-size: 16px; }
@@ -344,7 +342,7 @@ font-family: 'CothamSans';
   max-width: 750px;
   margin: 0 auto;
 font-family: 'MisterPixelTools', monospace;
-  font-weight: bold;
+
   position: relative; }
   .homepage .letter {
     font-size: 288px; }
@@ -490,7 +488,7 @@ font-family: 'MisterPixelTools', sans-serif;
       margin-top: 16px; } }
   .now h2 {
 font-family: 'CothamSans';
-    font-weight: bold;
+
     letter-spacing: 2px;
     font-size: 24px;
     margin-bottom: 8px; }
@@ -499,7 +497,6 @@ font-family: 'CothamSans';
         font-size: 21px; } }
   .now .now-what {
     margin-bottom: 30px;
-    font-style: italic;
 font-family: 'CothamSans';
       margin-left: 100px; }
     @media only screen and (max-width: 568px) {
@@ -536,7 +533,7 @@ font-family: 'CothamSans';
 font-family: 'CothamSans';
       font-size: 24px;
     line-height: 36px;
-    font-weight: bold; }
+   }
     @media only screen and (max-width: 568px) {
       .portfolio-index p {
         font-size: 21px; } }
@@ -576,8 +573,8 @@ font-family: 'CothamSans';
       @media only screen and (max-width: 868px) {
         .portfolio-index ul.tag-list li {
           margin-bottom: 12px; } }
-      .portfolio-index ul.tag-list li:hover {
-        /*cursor: pointer; */}
+      /* .portfolio-index ul.tag-list li:hover {
+        cursor: pointer;} */
       .portfolio-index ul.tag-list li:not(:last-child) {
         margin-right: 6px; }
       .portfolio-index ul.tag-list li:hover:nth-child(3n - 1), .portfolio-index ul.tag-list li.active:nth-child(3n - 1) {
@@ -728,8 +725,7 @@ font-family: 'CothamSans';
 font-family: 'CothamSans';
       font-size: 24px;
     letter-spacing: 2px;
-    line-height: 36px;
-    font-weight: bold;
+    line-height: 36px;;
     margin-bottom: 20px; }
     @media only screen and (max-width: 568px) {
       .speaker-info h2 {
@@ -738,7 +734,6 @@ font-family: 'CothamSans';
         letter-spacing: 1px; } }
   .speaker-info h3 {
     font-size: 20px;
-    font-style: italic;
 font-family: 'CothamSans';
       line-height: 24px;
     margin-left: 25px;
@@ -799,7 +794,7 @@ font-family: 'CothamSans';
   max-width: 1000px;
   margin: 20px auto; }
   .portfolio-item h2 {
-    font-weight: bold;
+
     margin-bottom: 30px; }
     @media only screen and (max-width: 568px) {
       .portfolio-item h2 {
